@@ -1,0 +1,16 @@
+[project]
+name = "invoice"
+version = "0.1.0"
+description = "Freight invoice upload dashboard: parse scanned transporter bills and check them against the freight order"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "numpy>=2.0",
+    "opencv-python>=4.10",
+    "pymupdf>=1.24",
+    "rapidocr-onnxruntime>=1.4.4",
+    "uvicorn>=0.30.0",
+]
+
+[tool.uv]
+package = false

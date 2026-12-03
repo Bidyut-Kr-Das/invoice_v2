@@ -1,0 +1,18 @@
+# uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# uploaded bills and their parsed results: real vendor documents, kept on this PC only
+uploads/
+
+# secrets, in case Google or other credentials come back
+.env
+credentials.json
+token.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
